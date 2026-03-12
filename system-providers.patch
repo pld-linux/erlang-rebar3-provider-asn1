@@ -1,0 +1,12 @@
+--- a/rebar.config
++++ b/rebar.config
+@@ -1,8 +1,4 @@
+ %% -*- erlang -*-
+ {erl_opts, [debug_info]}.
+-{deps, [{providers, "1.8.1"}]}.
++{deps, []}.
+ {hex, [{doc, edoc}]}.
+-{project_plugins, [
+-    rebar3_hex
+-]}.
+-
